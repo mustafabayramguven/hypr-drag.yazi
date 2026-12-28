@@ -19,7 +19,7 @@ Tested with Hyprland 0.57.2, foot 1.28.0 and Yazi 26.9.1, dropping into Brave. R
 ## Installation
 
 ```sh
-ya pkg add mustafabayramguven/hypr-drag
+ya pkg add shabyous/hypr-drag
 ```
 
 Add this to your `~/.config/yazi/init.lua`:
